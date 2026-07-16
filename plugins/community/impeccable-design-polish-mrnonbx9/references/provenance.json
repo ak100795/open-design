@@ -1,0 +1,26 @@
+{
+  "candidateId": "b8cee0ea-754b-4cd0-af54-5a7e39467a5d",
+  "projectId": "7861608c-0603-4b3f-9c42-9df39136d10e",
+  "runId": "35d39176-7710-42e6-b77e-063f05cc970a",
+  "conversationId": "2fda518a-36a6-4322-9fbe-e920ef6cbb64",
+  "provenance": {
+    "summary": "Detected from .od-skills/impeccable-design-polish-6b3941db75/SKILL.md, .od-skills/taste-skill-f3c20a22ee/SKILL.md after a successful run.",
+    "detectedAt": 1784214130784
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": ".od-skills/impeccable-design-polish-6b3941db75/SKILL.md",
+      "label": ".od-skills/impeccable-design-polish-6b3941db75/SKILL.md",
+      "size": 2941,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": ".od-skills/taste-skill-f3c20a22ee/SKILL.md",
+      "label": ".od-skills/taste-skill-f3c20a22ee/SKILL.md",
+      "size": 87915,
+      "copied": true
+    }
+  ]
+}
